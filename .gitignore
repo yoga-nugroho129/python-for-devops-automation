@@ -1,0 +1,48 @@
+# --- Virtual Environment ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Python Cache & Build ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Secrets, Credentials & Config Lokal (SANGAT PENTING) ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*secret*
+*credentials*
+kubeconfig
+*.kubeconfig
+
+# --- Cloud & IaC (Jika digabung dalam satu repo) ---
+.aws/
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# --- Logs & Output Sementara ---
+*.log
+*.bak
+*.tmp
+logs/
+
+# --- OS & IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
